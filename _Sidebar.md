@@ -1,10 +1,15 @@
 # Main
 * [[Home]]
 
+
 # Tutorials
-* [Basic Tutorial](Basic-Tutorial)
-* [Intermediate Tutorial](Intermediate-Tutorial)
-* [Advanced Tutorial](Advanced-Tutorial)
+* [[Authorizing Access to a Channel]]
+* [[Sending Single Payload Requests]]
+* [[Sending Multi Payload Requests]]
+
+# Debugging
+* [[Timing your Requests]]
+* [[Tracing Errors Finding Errors]]
 
 # Other
 * [Official Pushthis Documentation](https://pushthis.io/documentation)
