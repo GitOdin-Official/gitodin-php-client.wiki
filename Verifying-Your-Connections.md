@@ -7,6 +7,8 @@ $pushthis = new Pushthis('key', 'secret', 'Access Point');
 $pusthis->setPem("cacert.pem");
 ```
 
+##### If you dont have the pem File you can find it in the [Example folder](https://github.com/pushthis/pushthis-php-http/tree/master/examples) of the repository or [online](https://curl.haxx.se/ca/) for the up-to-date file.
+
 ---
 
 ### What is the Point of doing this?
