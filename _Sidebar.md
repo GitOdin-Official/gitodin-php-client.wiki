@@ -10,6 +10,7 @@
 
 # Debugging
 * [[Timing your Requests]]
+* [[Errors]]
 * [[Tracing Errors Finding Errors]]
 
 # Other
