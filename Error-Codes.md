@@ -28,3 +28,9 @@ This is because you are trying to Send a payload to the Auth API.
 This is a CURL Error. Make sure that you have the correct Access Point URL and your Firewall is not blocking it.
 
 ---
+
+## `The URL was not properly formatted.`
+
+You have entered a URL that CURL can not process, Check the [Pushthis.io Website](https://pushthis.io/documentation) for the Access URLs.
+
+---
