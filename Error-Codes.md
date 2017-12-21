@@ -34,3 +34,5 @@ This is a CURL Error. Make sure that you have the correct Access Point URL and y
 You have entered a URL that CURL can not process, Check the [Pushthis.io Website](https://pushthis.io/documentation) for the Access URLs.
 
 ---
+
+###### Check [CURL Errors for other Errors not Listed Here.](https://curl.haxx.se/libcurl/c/libcurl-errors.html)
