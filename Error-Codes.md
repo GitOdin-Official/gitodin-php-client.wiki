@@ -35,4 +35,4 @@ You have entered a URL that CURL can not process, Check the [Pushthis.io Website
 
 ---
 
-###### Check [CURL Errors for other Errors not Listed Here.](https://curl.haxx.se/libcurl/c/libcurl-errors.html)
+###### Check [here](https://curl.haxx.se/libcurl/c/libcurl-errors.html) for other CURL specific error not shown here.
