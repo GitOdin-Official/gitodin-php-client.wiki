@@ -14,6 +14,6 @@
 * [[Tracing Errors Finding Errors]]
 
 # Other
-* [Official Pushthis Documentation](https://pushthis.io/documentation)
+* [Official GitOdin Documentation](https://gitodin.com/documentation)
 * [[Quick Start]]
 * [[FAQ]]
