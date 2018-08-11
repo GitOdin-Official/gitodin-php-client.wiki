@@ -1,1 +1,1 @@
-###### For official documentation and API Support go to the [Pushthis.io](https://pushthis.io/documentation) website.
+###### For official documentation and API Support go to the [GitOdin.com](https://gitodin.com/documentation) website.
