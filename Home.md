@@ -1,4 +1,4 @@
-# Welcome to the Pushthis PHP API Docs!
-![Pushthis.io Code](https://i.imgur.com/Wtin9ju.png)
+# Welcome to the GitOdin PHP API Docs!
+![GitOdin Logo](https://camo.githubusercontent.com/33aefc091f87c0938fac1126bb737ec78e311e16/68747470733a2f2f6d656469612e646973636f72646170702e6e65742f6174746163686d656e74732f3435303831333131393932313338393536382f3435313439323339353536313931303239322f6c6f676f2d66696e616c2d776974682d746578742e706e67)
 ---
 ###### Select the Page you want from the Right Side of the page >>>
